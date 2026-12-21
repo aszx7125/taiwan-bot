@@ -1,22 +1,22 @@
 {
   "lstm": {
     "blind_win_rate": 0.7652,
-    "last_train": "2026-12-12 09:19"
+    "last_train": "2026-12-22 01:43"
   },
   "lgbm": {
-    "blind_win_rate": 0.9276,
-    "last_train": "2026-12-12 09:19"
+    "blind_win_rate": 0.5578,
+    "last_train": "2026-12-22 01:43"
   },
   "short": {
     "lgbm": {
-      "blind_win_rate": 0.6878,
+      "blind_win_rate": 0.8889,
       "short_capture_rate": 0.1079,
-      "last_train": "2026-12-12 09:19"
+      "last_train": "2026-12-22 01:43"
     },
     "lstm": {
       "blind_win_rate": 0.6172,
       "short_capture_rate": 0.413,
-      "last_train": "2026-12-12 09:19"
+      "last_train": "2026-12-22 01:43"
     }
   }
 }
